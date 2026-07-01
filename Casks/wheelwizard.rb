@@ -1,10 +1,10 @@
 cask "wheelwizard" do
-  version "2.4.10"
-  sha256 arm:   "placeholder_sha256_arm64",
-         intel: "placeholder_sha256_intel"
+  version "3"
+  sha256 arm:   "c1da07c244b542bb0ff05a4c209630531b0737ffe56fbee4e0f82058eae6468b",
+         intel: "41c8010428ff62250264dbfd3da7f0e01166c398129958278594362fc85ffc98"
 
   on_arm do
-    url "https://github.com/gdmagana/WheelWizard/releases/download/v#{version}/WheelWizard-macOSarm64.zip"
+    url "https://github.com/gdmagana/WheelWizard/releases/download/v3/WheelWizard-macOSarm64.zip"
   end
   on_intel do
     url "https://github.com/gdmagana/WheelWizard/releases/download/v#{version}/WheelWizard-macOSintel.zip"
